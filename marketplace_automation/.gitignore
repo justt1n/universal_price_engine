@@ -1,0 +1,13 @@
+settings.env
+.env
+creds*.json
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.idea/
+
